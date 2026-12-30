@@ -38,6 +38,8 @@ Ensure that *OneDrive* is either uninstalled, shut down, or disabled for the *Do
 
 Although *Wabbajack* provides **LIMITED** support for manual downloads from *Lover's Lab* (and other non-*Nexus* sources), it is **FIERCELY RECOMMENDED** to download all such files beforehand, and place them in the Downloads directory by hand.
 
+A list of those files is available here: [FILES.md](FILES.md)
+
 Download and launch the *Wabbajack* app.
 
 Login to *Nexus* and *Lover's Lab* via the *Wabbajack* app.
