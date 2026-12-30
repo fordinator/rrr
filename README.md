@@ -92,6 +92,11 @@ You can find out more about me at [https://vexation.me](https://vexation.me)
 
 ### Changelog
 
+**1.3.4**
+
+- Updated MNC to V17_0B. Updated Billyy's. Updated XPMSE.
+- Added a list of manually-downloaded files.
+  
 **1.3.3**
 
 - Updated *BakaFactory ABC* to 3.40
